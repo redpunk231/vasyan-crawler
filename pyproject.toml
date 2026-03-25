@@ -1,0 +1,20 @@
+[project]
+name = "vasyan_crawler"
+version = "0.1.0"
+description = "TODO"
+readme = "README.md"
+authors = [
+    { name = "Roman Karzhavin", email = "karzhavin.rd@ya.ru" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "exchangelib>=5.6.0",
+    "vasyan-core>=0.1.0",
+]
+
+[project.scripts]
+vasyan-crawler = "vasyan_crawler:main"
+
+[build-system]
+requires = ["uv_build>=0.10.10,<0.11.0"]
+build-backend = "uv_build"
